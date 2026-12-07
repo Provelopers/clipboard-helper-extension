@@ -42,7 +42,7 @@ GNOME Shell 46 (Ubuntu 24.04) and 50 (Ubuntu 26.04).
 ## The D-Bus interface
 
 Name `com.provelopers.Clipboard.Helper`, object `/com/provelopers/Clipboard/Helper`,
-interface `com.provelopers.Clipboard.Helper1` (see `helper.js` for the XML).
+interface `org.gnome.Shell.Extensions.ClipboardHelper` (see `helper.js` for the XML).
 The app's connection holds `com.provelopers.Clipboard.App`; the clipboard,
 paste, shortcut and menu calls are answered only for whoever holds that name.
 

@@ -29,7 +29,7 @@ const PANEL_TITLE = 'Clipboard';
 
 const INTERFACE_XML = `
 <node>
-  <interface name="com.provelopers.Clipboard.Helper1">
+  <interface name="org.gnome.Shell.Extensions.ClipboardHelper">
     <method name="GetVersion">
       <arg type="u" direction="out" name="version"/>
     </method>
@@ -194,7 +194,7 @@ export class ClipboardHelper {
 
     _fromApp(invocation) {
         if (this._appOwner !== null && invocation.get_sender() === this._appOwner) return true;
-        invocation.return_dbus_error('com.provelopers.Clipboard.Helper.Error.NotAllowed',
+        invocation.return_dbus_error('org.gnome.Shell.Extensions.ClipboardHelper.Error.NotAllowed',
             'Only the Clipboard app may do this.');
         return false;
     }
